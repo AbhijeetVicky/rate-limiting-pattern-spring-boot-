@@ -1,0 +1,11 @@
+package com.payment_service.config;
+
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+public class RestConfig {
+    @Bean
+    public RestTemplate restTemplate() {
+        return new RestTemplate();
+    }
+}
